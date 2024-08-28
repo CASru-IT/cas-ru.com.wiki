@@ -1,1 +1,2 @@
-Welcome to the cas-ru.com wiki!
+ここに決まったことを色々書いていきます。  
+右側のリンクからどうぞ。
